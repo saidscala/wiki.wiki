@@ -25,5 +25,14 @@ Catégorie | Nom du module | Description en français
   | git | Déploie du code depuis un dépôt Git.
 
 </div><!--EndFragment-->
+
+**dnf :** pour installer des packages
+**service :** démarrer arrêter activer un service
+**debug :** pour écrire un texte
+**ping :** tester la connectivité
+
+pour voir l'aide relatif à un module : ansible-doc "nom-du-module"
+pour aller directement à la partie des exemple d'un module: ansible-doc -s "nom-du-module" ou ansible-doc --snippet "nom-du-module"
+
 </body>
 </html>
