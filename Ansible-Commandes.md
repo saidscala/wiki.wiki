@@ -12,4 +12,6 @@ pour utiliser ansible avec mot de passe:
 
 ansible localhost -m ping -u user -k # le -k --ask-pass c'est pour demander le mot de passe 
 
+-C : cette option est utilisée pour dry run
+
 
