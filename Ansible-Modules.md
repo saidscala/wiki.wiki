@@ -32,7 +32,16 @@ Catégorie | Nom du module | Description en français
 **ping :** tester la connectivité
 
 pour voir l'aide relatif à un module : ansible-doc "nom-du-module"
-pour aller directement à la partie des exemple d'un module: ansible-doc -s "nom-du-module" ou ansible-doc --snippet "nom-du-module"
+
+pour aller directement à la partie des exemple d'un module: 
+
+ansible-doc -s "nom-du-module" ou ansible-doc --snippet "nom-du-module"
+
+ou
+
+**ansible-doc stat |grep -A 15 "EXAMPLES"**
+
+
 
 </body>
 </html>
