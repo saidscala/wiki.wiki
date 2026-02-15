@@ -53,4 +53,6 @@ ou
 
 **ping :** tester la connectivité
 
+**blockinfile :** Ajouter plusieurs lignes de texte dans un fichier
+
 
