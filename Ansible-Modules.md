@@ -78,4 +78,6 @@ package	Gestion des paquets	Module générique pour la gestion des paquets	Insta
 
 **blockinfile** Ajouter plusieurs lignes de texte dans un fichier
 
+**parted** créer une nouvelle partition
+
 
