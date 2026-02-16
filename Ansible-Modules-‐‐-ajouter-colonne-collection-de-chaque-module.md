@@ -80,4 +80,6 @@ package	Gestion des paquets	Module générique pour la gestion des paquets	Insta
 
 **parted** créer une nouvelle partition
 
+**filesystem** formater le fs
+
 
