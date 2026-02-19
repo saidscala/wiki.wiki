@@ -20,5 +20,10 @@ adhoc commands:
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/444bdc18-a527-435d-b9bc-0da9c5353151" />
 
+ansible all -m shell -a "systemctl status httpd"
+
+ansible all -m shell -a "rpm -qa |grep httpd"
+
+
 
 
