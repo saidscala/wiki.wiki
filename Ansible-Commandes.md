@@ -16,4 +16,9 @@ ansible localhost -m ping -u user -k # le -k --ask-pass c'est pour demander le m
 
 exemple:  **ansible-playbook -i "192.168.30.189,"  create-dir-file.yaml -C**
 
+adhoc commands:
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/444bdc18-a527-435d-b9bc-0da9c5353151" />
+
+
 
