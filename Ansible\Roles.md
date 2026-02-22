@@ -8,3 +8,8 @@
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/ace82045-d865-4762-b081-1603949c5d44" />
 
+### Il y'a un grand nombre de roles dans ansible galaxy à utiliser dans les éploiements:
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6b1c794e-37ee-47d2-a760-cba240bdebf0" />
+
+
