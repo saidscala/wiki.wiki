@@ -1,6 +1,6 @@
 # Mots clés:
 
-Structure Playbook, Play, Task, ansible-doc, Loop (boucle), When (condition), Role, Tags, Variables 
+Structure Playbook, Play, Task, ansible-doc, Loop (boucle), When (condition), Role, ansible-galaxy, Tags, Variables 
 
 # Définitions:
 
