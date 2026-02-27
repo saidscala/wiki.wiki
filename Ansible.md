@@ -1,5 +1,7 @@
 # Mots clés:
 
+[Ansible Kill](https://github.com/saidscala/wiki/wiki/Ansible-Admin-Kill-ChangePWD)
+
 Structure Playbook, Play, Task, ansible-doc, Loop (boucle), When (condition), Role, ansible-galaxy, Tags, Variables, ansible-vault 
 
 ### Play : 
