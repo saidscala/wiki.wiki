@@ -2,10 +2,6 @@
 
 Structure Playbook, Play, Task, ansible-doc, Loop (boucle), When (condition), Role, ansible-galaxy, Tags, Variables, ansible-vault 
 
-# Définitions:
-
-<img width="945" height="531" alt="image" src="https://github.com/user-attachments/assets/e9f874b6-328e-4d16-8333-b407e83b6e47" />
-
 ### Play : Un playbook est un fichier YAML qui définit une ou plusieurs pièces (plays), chacune associant des hôtes à des tâches à exécuter. Il constitue l'unité de base de l'automatisation des configurations.
 
 ### Task : Une tâche est une action atomique exécutée par Ansible, comme installer un paquet ou copier un fichier. Elle représente l'unité de travail la plus élémentaire dans un playbook.
@@ -21,3 +17,9 @@ Structure Playbook, Play, Task, ansible-doc, Loop (boucle), When (condition), Ro
 ### Variables : Les variables sont des valeurs nommées qui paramètrent les playbooks et rôles, rendant l'automatisation dynamique et adaptable. Elles peuvent être définies à plusieurs endroits selon une hiérarchie de précédence claire.
 
 ### ansible-vault : Cet utilitaire permet de chiffrer des fichiers ou des chaînes de caractères sensibles (comme des mots de passe) dans les projets Ansible. Il assure que les secrets peuvent être versionnés en toute sécurité tout en restant protégés.
+
+# Définitions:
+
+<img width="945" height="531" alt="image" src="https://github.com/user-attachments/assets/e9f874b6-328e-4d16-8333-b407e83b6e47" />
+
+
