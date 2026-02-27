@@ -2,7 +2,7 @@
 
 Structure Playbook, Play, Task, ansible-doc, Loop (boucle), When (condition), Role, ansible-galaxy, Tags, Variables, ansible-vault 
 
-# ### Play : 
+### Play : 
 
 Un playbook est un fichier YAML qui définit une ou plusieurs pièces (plays), chacune associant des hôtes à des tâches à exécuter. Il constitue l'unité de base de l'automatisation des configurations.
 
