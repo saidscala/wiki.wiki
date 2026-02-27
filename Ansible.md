@@ -40,4 +40,84 @@ Cet utilitaire permet de chiffrer des fichiers ou des chaînes de caractères se
 
 <img width="945" height="531" alt="image" src="https://github.com/user-attachments/assets/e9f874b6-328e-4d16-8333-b407e83b6e47" />
 
+# Résumé
+
+┌─────────────────────────────────────────────────────────────────┐
+│                    ARCHITECTURE ANSIBLE                         │
+│                                                                 │
+│  📦 ansible-galaxy                🛡️ ansible-vault              │
+│  (Gestionnaire de rôles)          (Chiffrement des secrets)     │
+│         │                                    │                  │
+│         ▼                                    │                  │
+│  ┌─────────────┐        📚 ansible-doc       │                  │
+│  │    RÔLE     │◄─────── (Documentation)     │                  │
+│  │             │                             │                  │
+│  │  ┌─────────┐│     Structure standardisée  │                  │
+│  │  │ tasks/  ││     ┌────────────────────┐ │                  │
+│  │  │ handlers/││     │ web_server_role    │ │                  │
+│  │  │ templates/││     │ ├── tasks/        │ │                  │
+│  │  │ vars/    ││     │ ├── handlers/      │ │                  │
+│  │  │ defaults/││     │ ├── templates/     │ │                  │
+│  │  │ meta/    ││     │ ├── vars/          │ │                  │
+│  │  └─────────┘│     │ └── defaults/       │ │                  │
+│  └─────────────┘     └────────────────────┘ │                  │
+│         │                                    │                  │
+│    Inclus dans                               │                  │
+│         │                                    │                  │
+│         ▼                                    │                  │
+│  ┌────────────────────────────────────┐      │                  │
+│  │           PLAYBOOK                  │      │                  │
+│  │  ┌────────────────────────────────┐ │      │                  │
+│  │  │           PLAY 1                │ │      │                  │
+│  │  │  hosts: webservers              │ │      │                  │
+│  │  │  variables:                      │ │      │                  │
+│  │  │    - http_port: 80              │ │◄─────┘                  │
+│  │  │    - server_name: "example.com" │ │                         │
+│  │  │                                  │ │      Variables         │
+│  │  │  TÂCHES:                         │ │      (Données)         │
+│  │  │    ┌──────────────────────────┐ │ │                         │
+│  │  │    │ TASK 1                   │ │ │      🏷️ Tags           │
+│  │  │    │ name: Install Apache     │ │ │      - apache          │
+│  │  │    │ module: apt               │ │ │      - config          │
+│  │  │    │ tags: [apache, install]   │ │ │      - security        │
+│  │  │    └──────────────────────────┘ │ │                         │
+│  │  │         │                        │ │                         │
+│  │  │    ┌──────────────────────────┐ │ │                         │
+│  │  │    │ TASK 2                   │ │ │                         │
+│  │  │    │ name: Copy config        │ │ │                         │
+│  │  │    │ module: template          │ │ │                         │
+│  │  │    │ tags: [apache, config]    │ │ │                         │
+│  │  │    └──────────────────────────┘ │ │                         │
+│  │  │         │                        │ │                         │
+│  │  │    └── ...                     │ │                         │
+│  │  └────────────────────────────────┘ │                         │
+│  │                                      │                         │
+│  │  ┌────────────────────────────────┐ │                         │
+│  │  │           PLAY 2                │ │                         │
+│  │  │  hosts: databases               │ │                         │
+│  │  │  ...                             │ │                         │
+│  │  └────────────────────────────────┘ │                         │
+│  └────────────────────────────────────┘                           │
+│                                                                   │
+└─────────────────────────────────────────────────────────────────┘
+
+Relations clés à retenir :
+Playbook 📋 = Conteneur de Plays
+
+Play 🎭 = Associe hôtes + tâches
+
+Task ✅ = Action unitaire (module + paramètres)
+
+Role 📦 = Package réutilisable de tasks + vars + handlers + templates
+
+Variables 🔢 = Données paramétrables
+
+Tags 🏷️ = Filtres d'exécution
+
+ansible-galaxy 🌌 = Téléchargeur/partageur de rôles
+
+ansible-vault 🔐 = Gardien des secrets
+
+ansible-doc 📚 = Manuel des modules
+
 
