@@ -34,7 +34,7 @@ Les variables sont des valeurs nommées qui paramètrent les playbooks et rôles
 
 Cet utilitaire permet de chiffrer des fichiers ou des chaînes de caractères sensibles (comme des mots de passe) dans les projets Ansible. Il assure que les secrets peuvent être versionnés en toute sécurité tout en restant protégés.
 
-# Définitions:
+# Structure de Yaml Ansible:
 
 <img width="945" height="531" alt="image" src="https://github.com/user-attachments/assets/e9f874b6-328e-4d16-8333-b407e83b6e47" />
 
